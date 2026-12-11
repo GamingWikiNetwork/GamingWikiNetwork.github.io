@@ -97,4 +97,9 @@
 - event:
   date: "April 22, 2026"
   description: "Cookie Run Wiki joins the GWN as a member."
+  url: "https://gamingwikinetwork.org/cookierunwiki"
+- event:
+  date: "December 11, 2026"
+  description: "Sword of Moonlight Wiki joins the GWN as a member."
+  url: "https://gamingwikinetwork.org/swordofmoonlightwiki"
   

@@ -217,6 +217,15 @@
   discord: "hJ98RgJ"
   twitter: "trekonlinewiki"
 - member:
+  id: "swordofmoonlightwiki"
+  name: "Sword of Moonlight Wiki"
+  description: "The Sword of Moonlight Wiki is a comprehensive database of everything regarding Sword of Moonlight, its games, and the wonderful King's Field series from which it sprouted."
+  logo: "/images/logos/swordofmoonlight.png"
+  url: "https://wiki.swordofmoonlight.com/"
+  mainpage: "Main_Page"
+  bluesky: "swordofmoonlight.com"
+  discord: "wr7p5D6wEx"
+- member:
   id: "tcoaalwiki"
   name: "The Coffin of Andy and Leyley Wiki"
   description: "The Coffin of Andy and Leyley Wiki covers the hit game by Kit9Studio since December 31, 2023."
